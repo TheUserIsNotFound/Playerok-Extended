@@ -16,7 +16,7 @@
    - **Firefox:** [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/) или [Violentmonkey](https://addons.mozilla.org/ru/firefox/addon/violentmonkey/)
 2. Нажмите на ссылку ниже — менеджер скриптов автоматически предложит установить расширение:
 
-   👉 **[Установить Playerok Extended v2.22.0](https://github.com/TheUserIsNotFound/Playerok-Extended/releases/latest/download/Playerok-Extended.user.js)**
+   👉 **[Установить Playerok Extended](https://github.com/TheUserIsNotFound/Playerok-Extended/releases/latest/download/Playerok-Extended.user.js)**
 
 3. Подтвердите установку в открывшейся вкладке менеджера и обновите страницу `playerok.com`.
 
