@@ -3,6 +3,11 @@
 // @namespace    playerok-extended
 // @version      2.22.0
 // @description  Панель под окном «Пополнение Steam» на Playerok (логин, промокоды, конвертер ₽/₴/₸/$), скрытие верхних баннеров (переключатель в меню) и cookie-баннера, кнопка временной почты на /profile/auth.
+// @author       TheUserIsNotFound
+// @homepageURL  https://github.com/TheUserIsNotFound/Playerok-Extended
+// @supportURL   https://github.com/TheUserIsNotFound/Playerok-Extended/issues
+// @updateURL    https://github.com/TheUserIsNotFound/Playerok-Extended/releases/latest/download/Playerok-Extended.user.js
+// @downloadURL  https://github.com/TheUserIsNotFound/Playerok-Extended/releases/latest/download/Playerok-Extended.user.js
 // @match        https://playerok.com/*
 // @connect      store.steampowered.com
 // @connect      open.er-api.com
