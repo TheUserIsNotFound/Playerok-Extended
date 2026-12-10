@@ -1,3 +1,5 @@
+<div align="center">
+
 # Playerok Extended
 
 ![Version](https://img.shields.io/badge/version-2.22.0-2663F0?style=flat-square)
@@ -6,6 +8,8 @@
 ![License](https://img.shields.io/badge/license-MIT-informational?style=flat-square)
 
 Пользовательский скрипт (userscript) для **Playerok**, который расширяет страницу пополнения Steam и делает интерфейс сайта удобнее: добавляет быструю подстановку логина Steam, мультивалютный конвертер с расчётом комиссии, автоматический подбор промокодов, быстрый переход к временной почте и скрытие навязчивых баннеров.
+
+</div>
 
 ---
 
