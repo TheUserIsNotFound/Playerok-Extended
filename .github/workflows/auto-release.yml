@@ -1,0 +1,44 @@
+name: Auto Release UserScript
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Playerok-Extended.user.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read @version and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILE="Playerok-Extended.user.js"
+          VERSION=$(grep -m1 -E '^//[[:space:]]*@version[[:space:]]+' "$FILE" | sed -E 's/^\/\/[[:space:]]*@version[[:space:]]+//' | tr -d '\r' | xargs)
+
+          if [ -z "$VERSION" ]; then
+            echo "Ошибка: не найдена строка @version в $FILE"
+            exit 1
+          fi
+
+          TAG="v${VERSION}"
+          echo "Обнаружена версия скрипта: $VERSION (тег: $TAG)"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Релиз $TAG уже существует. Повысьте @version для создания нового релиза."
+            exit 0
+          fi
+
+          gh release create "$TAG" "$FILE" \
+            --title "Playerok Extended $TAG" \
+            --generate-notes \
+            --latest
